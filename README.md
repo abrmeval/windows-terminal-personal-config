@@ -2,7 +2,16 @@
 
 This repository stores a personal configuration for Windows Terminal.
 
-The complete configuration is in [`settings.json`](settings.json). It defines:
+The repository's [`settings.json`](settings.json) is the original, source-controlled copy of the Windows Terminal configuration. Windows Terminal's normal settings file is linked to this repository file by a symbolic link, so changes made in this repository are reflected in Windows Terminal:
+
+```text
+%LOCALAPPDATA%\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
+    -> WORKSPACE\windows-terminal-personal-config\settings.json
+```
+
+If Windows Terminal is installed from another distribution or channel, it may use a different package name, for example `Microsoft.WindowsTerminalPreview_8wekyb3d8bbwe`.
+
+The configuration defines:
 
 - the default and available terminal profiles
 - the default appearance and Agave Nerd Font
@@ -10,14 +19,9 @@ The complete configuration is in [`settings.json`](settings.json). It defines:
 - pane-split actions and keybindings
 - the new-tab menu
 
-## Install or apply the configuration
+## Symbolic link setup
 
-1. Back up the existing Windows Terminal settings.
-2. Open Windows Terminal settings and choose **Open JSON**.
-3. Copy the contents of [`settings.json`](settings.json) into the opened file.
-4. Save the file and restart Windows Terminal if the changes are not applied automatically.
-
-The in-app JSON editor is the safest way to identify the exact per-user settings path on your installation.
+Create the link using an elevated Command Prompt or PowerShell after backing up any existing settings file. Execute the script CreateSymbolicLink.ps1 and follow the instructions.
 
 ## Configuration summary
 
