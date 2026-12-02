@@ -1,133 +1,153 @@
 {
-    "$help": "https://aka.ms/terminal-documentation",
-    "$schema": "https://aka.ms/terminal-profiles-schema",
-    "actions": [],
-    "copyFormatting": "none",
-    "copyOnSelect": false,
-    "defaultProfile": "{61c54bbd-c2c6-5271-96e7-009a87ff44bf}",
-    "keybindings":
-    [
-        {
-            "id": "Terminal.CopyToClipboard",
-            "keys": "ctrl+c"
-        },
-        {
-            "id": "Terminal.PasteFromClipboard",
-            "keys": "ctrl+v"
-        },
-        {
-            "id": "Terminal.FindText",
-            "keys": "ctrl+shift+f"
-        },
-        {
-            "id": "Terminal.DuplicatePaneAuto",
-            "keys": "alt+shift+d"
-        }
-    ],
-    "newTabMenu":
-    [
-        {
-            "type": "remainingProfiles"
-        }
-    ],
-    "profiles":
+  "$help": "https://aka.ms/terminal-documentation",
+  "$schema": "https://aka.ms/terminal-profiles-schema",
+  "actions": [
     {
-        "defaults":
-        {
-            "background": "#0C2B25",
-            "colorScheme": "Teal Solarized PowerShell-AMV",
-            "font":
-            {
-                "face": "Agave Nerd Font"
-            },
-            "foreground": "#94D4C5",
-            "opacity": 86,
-            "useAcrylic": false
-        },
-        "list":
-        [
-            {
-                "commandline": "%SystemRoot%\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
-                "guid": "{61c54bbd-c2c6-5271-96e7-009a87ff44bf}",
-                "hidden": false,
-                "name": "Windows PowerShell"
-            },
-            {
-                "commandline": "%SystemRoot%\\System32\\cmd.exe",
-                "guid": "{0caa0dad-35be-5f56-a8ff-afceeeaa6101}",
-                "hidden": false,
-                "name": "Command Prompt"
-            },
-            {
-                "guid": "{b453ae62-4e3d-5e58-b989-0a998ec441b8}",
-                "hidden": false,
-                "name": "Azure Cloud Shell",
-                "source": "Windows.Terminal.Azure"
-            },
-            {
-                "guid": "{c3ea507e-9aa5-5cd4-b8ea-f5d3e8db3d2d}",
-                "hidden": false,
-                "name": "Developer Command Prompt for VS 18",
-                "source": "Windows.Terminal.VisualStudio"
-            },
-            {
-                "guid": "{d4533232-d6f2-556c-b1f0-771c8282910c}",
-                "hidden": false,
-                "name": "Developer PowerShell for VS 18",
-                "source": "Windows.Terminal.VisualStudio"
-            },
-            {
-                "guid": "{5782d5fc-65e3-5158-980c-6665ecd2f624}",
-                "hidden": false,
-                "name": "Developer Command Prompt for VS 18 (2)",
-                "source": "Windows.Terminal.VisualStudio"
-            },
-            {
-                "guid": "{b4dba90f-a1e5-5b5a-b3b9-7d94ebe849d8}",
-                "hidden": false,
-                "name": "Developer PowerShell for VS 18 (2)",
-                "source": "Windows.Terminal.VisualStudio"
-            },
-            {
-                "guid": "{644f779f-1251-57a8-ab03-1f6a50202945}",
-                "hidden": false,
-                "name": "Ubuntu",
-                "source": "Microsoft.WSL"
-            },
-            {
-                "guid": "{574e775e-4f2a-5b96-ac1e-a2962a402336}",
-                "hidden": false,
-                "name": "PowerShell",
-                "source": "Windows.Terminal.PowershellCore"
-            }
-        ]
+      "command": {
+        "action": "splitPane",
+        "split": "vertical"
+      },
+      "id": "User.SplitVertical"
     },
-    "schemes":
-    [
-        {
-            "background": "#0C2B25",
-            "black": "#165749",
-            "blue": "#6CB6E8",
-            "brightBlack": "#5E8A80",
-            "brightBlue": "#92CBF2",
-            "brightCyan": "#7FE3EE",
-            "brightGreen": "#A0FFC0",
-            "brightPurple": "#F08FB5",
-            "brightRed": "#FF8A82",
-            "brightWhite": "#FDF6E3",
-            "brightYellow": "#F5DA8F",
-            "cursorColor": "#7CF5A5",
-            "cyan": "#4FD1E0",
-            "foreground": "#94D4C5",
-            "green": "#7CF5A5",
-            "name": "Teal Solarized PowerShell-AMV",
-            "purple": "#E8749F",
-            "red": "#FF6B62",
-            "selectionBackground": "#1F5A4D",
-            "white": "#BDEBDF",
-            "yellow": "#EBC96F"
-        }
-    ],
-    "theme": "system",
-    "themes": []
+    {
+      "command": {
+        "action": "splitPane",
+        "split": "horizontal"
+      },
+      "id": "User.SplitHorizontal"
+    }
+  ],
+  "copyFormatting": "none",
+  "copyOnSelect": false,
+  "defaultProfile": "{61c54bbd-c2c6-5271-96e7-009a87ff44bf}",
+  "keybindings": [
+    {
+      "id": "Terminal.CopyToClipboard",
+      "keys": "ctrl+c"
+    },
+    {
+      "id": "Terminal.PasteFromClipboard",
+      "keys": "ctrl+v"
+    },
+    {
+      "id": "Terminal.FindText",
+      "keys": "ctrl+shift+f"
+    },
+    {
+      "id": "Terminal.DuplicatePaneAuto",
+      "keys": "alt+shift+d"
+    },
+    {
+      "id": "User.SplitVertical",
+      "keys": "ctrl+shift+d"
+    },
+    {
+      "id": "User.SplitHorizontal",
+      "keys": "ctrl+shift+e"
+    },
+    {
+      "id": "Terminal.ClosePane",
+      "keys": "ctrl+shift+x"
+    }
+  ],
+  "newTabMenu": [
+    {
+      "type": "remainingProfiles"
+    }
+  ],
+  "profiles": {
+    "defaults": {
+      "background": "#0C2B25",
+      "colorScheme": "Teal Solarized PowerShell-AMV",
+      "font": {
+        "face": "Agave Nerd Font"
+      },
+      "foreground": "#94D4C5",
+      "opacity": 86,
+      "useAcrylic": false
+    },
+    "list": [
+      {
+        "commandline": "%SystemRoot%\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "guid": "{61c54bbd-c2c6-5271-96e7-009a87ff44bf}",
+        "hidden": false,
+        "name": "Windows PowerShell"
+      },
+      {
+        "commandline": "%SystemRoot%\\System32\\cmd.exe",
+        "guid": "{0caa0dad-35be-5f56-a8ff-afceeeaa6101}",
+        "hidden": false,
+        "name": "Command Prompt"
+      },
+      {
+        "guid": "{b453ae62-4e3d-5e58-b989-0a998ec441b8}",
+        "hidden": false,
+        "name": "Azure Cloud Shell",
+        "source": "Windows.Terminal.Azure"
+      },
+      {
+        "guid": "{c3ea507e-9aa5-5cd4-b8ea-f5d3e8db3d2d}",
+        "hidden": false,
+        "name": "Developer Command Prompt for VS 18",
+        "source": "Windows.Terminal.VisualStudio"
+      },
+      {
+        "guid": "{d4533232-d6f2-556c-b1f0-771c8282910c}",
+        "hidden": false,
+        "name": "Developer PowerShell for VS 18",
+        "source": "Windows.Terminal.VisualStudio"
+      },
+      {
+        "guid": "{5782d5fc-65e3-5158-980c-6665ecd2f624}",
+        "hidden": false,
+        "name": "Developer Command Prompt for VS 18 (2)",
+        "source": "Windows.Terminal.VisualStudio"
+      },
+      {
+        "guid": "{b4dba90f-a1e5-5b5a-b3b9-7d94ebe849d8}",
+        "hidden": false,
+        "name": "Developer PowerShell for VS 18 (2)",
+        "source": "Windows.Terminal.VisualStudio"
+      },
+      {
+        "guid": "{644f779f-1251-57a8-ab03-1f6a50202945}",
+        "hidden": false,
+        "name": "Ubuntu",
+        "source": "Microsoft.WSL"
+      },
+      {
+        "guid": "{574e775e-4f2a-5b96-ac1e-a2962a402336}",
+        "hidden": false,
+        "name": "PowerShell",
+        "source": "Windows.Terminal.PowershellCore"
+      }
+    ]
+  },
+  "schemes": [
+    {
+      "background": "#0C2B25",
+      "black": "#165749",
+      "blue": "#6CB6E8",
+      "brightBlack": "#5E8A80",
+      "brightBlue": "#92CBF2",
+      "brightCyan": "#7FE3EE",
+      "brightGreen": "#A0FFC0",
+      "brightPurple": "#F08FB5",
+      "brightRed": "#FF8A82",
+      "brightWhite": "#FDF6E3",
+      "brightYellow": "#F5DA8F",
+      "cursorColor": "#7CF5A5",
+      "cyan": "#4FD1E0",
+      "foreground": "#94D4C5",
+      "green": "#7CF5A5",
+      "name": "Teal Solarized PowerShell-AMV",
+      "purple": "#E8749F",
+      "red": "#FF6B62",
+      "selectionBackground": "#1F5A4D",
+      "white": "#BDEBDF",
+      "yellow": "#EBC96F"
+    }
+  ],
+  "theme": "system",
+  "themes": []
 }
